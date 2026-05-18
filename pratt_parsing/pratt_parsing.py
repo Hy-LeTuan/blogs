@@ -4,11 +4,11 @@ from nodes import Expr, Binary, Unary, Number
 from parser import BaseParser
 
 PRECEDENCES: dict[str, tuple[int, int]] = {
-        "+": (1, 1), # '+'
-        "-": (1, 1), # '-'
-        "*": (2, 2), # '*'
-        "/": (2, 2), # '/'
-        "^": (4, 3), # '^'
+        "+": (1, 1),
+        "-": (1, 1),
+        "*": (2, 2),
+        "/": (2, 2),
+        "^": (4, 3),
 }
 
 PREFIX_PRECEDENCE : int = 10
